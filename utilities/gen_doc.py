@@ -289,7 +289,7 @@ def generate_comprehensive_model_mapping():
 
     # Save to file
     doc_content = '\n'.join(doc_lines)
-    output_path = Path('openmed_complete_model_mapping.md')
+    output_path = Path('../docs/openmed_complete_model_mapping.md')
     output_path.write_text(doc_content)
 
     # Also save as JSON for programmatic access
@@ -314,7 +314,7 @@ def generate_comprehensive_model_mapping():
         }
     }
 
-    json_path = Path('openmed_model_mapping.json')
+    json_path = Path('../docs/openmed_model_mapping.json')
     json_path.write_text(json.dumps(json_data, indent=2))
 
     print(f"\n✅ Documentation generated successfully!")
